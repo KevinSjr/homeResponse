@@ -10,221 +10,301 @@
   <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
   <style>
-    .navbutton{color: white;
-    font-size: clamp(10px,2vw,20px);}
-    .text1{  font-size: clamp(10px,2vw,20px);}
-    .title1{
-    color: #03254c;
-    font-weight: bold;
-       font-size: clamp(20px,4vw,40px);
-}
-
+    /* Estilos base */
+    body {
+      overflow-x: hidden;
+    }
+    
+    .navbutton {
+      color: white;
+      font-size: clamp(10px, 2vw, 20px);
+      text-align: center;
+      width: 100%;
+    }
+    
+    .text1 {
+      font-size: clamp(10px, 2vw, 20px);
+    }
+    
+    .title1 {
+      color: #03254c;
+      font-weight: bold;
+      font-size: clamp(20px, 4vw, 40px);
+    }
+    
+    .btn {
+      margin: 20px auto;
+      display: block;
+      font-size: clamp(12px, 1.5vw, 18px);
+    }
+    
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+    
+    /* Cabeçalho responsivo */
+    .header-container {
+      background-color: #03254c;
+      padding: 20px 0;
+    }
+    
+    .logo-container img {
+      max-width: 100%;
+      height: auto;
+    }
+    
+    /* Espaçamento de seções */
+    .section-spacing {
+      margin-top: 5%;
+      margin-bottom: 5%;
+    }
+    
+    /* Media queries */
+    @media (max-width: 768px) {
+      .header-container {
+        padding: 10px 0;
+      }
+      
+      .section-spacing {
+        margin-top: 10%;
+        margin-bottom: 10%;
+      }
+      
+      .reverse-columns-mobile {
+        flex-direction: column-reverse;
+      }
+    }
+    
+    @media (max-width: 576px) {
+      .btn {
+        width: 80%;
+      }
+    }
   </style>
 </head>
 <body>
-<div class="container-fluid" 
-     style="background-color: #03254c; height: 200px;">
-     <div class="row">
-    <div class="col-5"></div>
-    <div class="col-2"><img src="Imagens/Logo_DayDreaming_trasp 1.png" style="width: 18.382vw; height: 32.552vh;"></div>
-    <div class="col-3"></div>
-    <div class="col-2">
-        <img src="Imagens/Group 49.png" style="width: 14.706vw;height: 10.417vh;">
+<div class="container-fluid header-container">
+    <div class="row">
+        <div class="col-md-5 col-sm-3 col-2"></div>
+        <div class="col-md-2 col-sm-6 col-8 logo-container text-center">
+            <img src="Imagens/Logo_DayDreaming_trasp 1.png" alt="Logo DayDreaming">
+        </div>
+        <div class="col-md-3 col-sm-1 d-none d-sm-block"></div>
+        <div class="col-md-2 col-sm-2 col-2 text-right">
+            <img src="Imagens/Group 49.png" alt="Group 49">
+        </div>
     </div>
-     </div>
 </div>
 <div class="container-fluid">
     <div class="row">
-        <div class="col-xl-3 col-lg-3 col-sm-12 col-md-12 col-12" style="background-color: #2a9df4; height: 100px; border: 5px solid white; display: flex; justify-content: center; align-items: center;">
+        <div class="col-xl-3 col-lg-3 col-sm-6 col-md-6 col-6" style="background-color: #2a9df4; min-height: 60px; border: 5px solid white; display: flex; justify-content: center; align-items: center; padding: 15px 5px;">
             <p class="navbutton">Quem Somos</p>
         </div>
-        <div class="col-xl-3 col-lg-3 col-sm-12 col-md-12 col-12" style="background-color: #2a9df4; height: 100px; border: 5px solid white; display: flex; justify-content: center; align-items: center;">
+        <div class="col-xl-3 col-lg-3 col-sm-6 col-md-6 col-6" style="background-color: #2a9df4; min-height: 60px; border: 5px solid white; display: flex; justify-content: center; align-items: center; padding: 15px 5px;">
             <p class="navbutton">Teste Vocacional</p>
         </div>
-        <div class="col-xl-3 col-lg-3 col-sm-12 col-md-12 col-12" style="background-color: #2a9df4; height: 100px; border: 5px solid white; display: flex; justify-content: center; align-items: center;">
+        <div class="col-xl-3 col-lg-3 col-sm-6 col-md-6 col-6" style="background-color: #2a9df4; min-height: 60px; border: 5px solid white; display: flex; justify-content: center; align-items: center; padding: 15px 5px;">
             <p class="navbutton">Simulador Prático</p>
         </div>
-        <div class="col-xl-3 col-lg-3 col-sm-12 col-md-12 col-12" style="background-color: #2a9df4; height: 100px; border: 5px solid white; display: flex; justify-content: center; align-items: center;">
+        <div class="col-xl-3 col-lg-3 col-sm-6 col-md-6 col-6" style="background-color: #2a9df4; min-height: 60px; border: 5px solid white; display: flex; justify-content: center; align-items: center; padding: 15px 5px;">
             <p class="navbutton">Comunidade</p>
         </div>
     </div>
 </div>
-<div class="container-fluid" 
-     style="display: flex; justify-content: center; align-items: center;">
-<img src="Imagens/primeira sessão.png" style="width: 100%;height: auto;">
+<div class="container-fluid text-center section-spacing">
+    <img src="Imagens/primeira sessão.png" alt="Primeira sessão" class="img-fluid">
 </div>
-<div class="container-fluid">
-    <div class="row">
-        <div class="col-4" style="display: flex; justify-content: center; align-items: center;">
+<div class="container-fluid section-spacing">
+    <div class="row text-center">
+        <div class="col-md-4 col-sm-4 col-12 mb-2">
             <p class="text1" style="color: #929DE3;">Proficiência em Idiomas</p>
         </div>
-         <div class="col-4" style="display: flex; justify-content: center; align-items: center;">
+        <div class="col-md-4 col-sm-4 col-12 mb-2">
             <p class="text1" style="color: #187bcd;">Exames Padronizados</p>
         </div>
-         <div class="col-4" style="display: flex; justify-content: center; align-items: center;">
+        <div class="col-md-4 col-sm-4 col-12 mb-2">
             <p class="text1" style="color: #1167b1;">Principais Programa de Bolsas</p>
         </div>
     </div>
     <div class="row">
-<div class="col-lg-1 col-xl-1 col-md-6 col-sm-6 col-6" style="background-color: #929DE3; height: 100px; border: 5px solid white;">
-    <p class="text1" style="color: white;">TOEFL | IELTS <br>
-        <span style="display: block; text-align: right;">Inglês</span>
-    </p>
-</div>
-
-<div class="col-lg-1 col-xl-1 col-md-6 col-sm-6 col-6" style="background-color: #929DE3; height: 100px; border: 5px solid white;">
-    <p class="text1" style="color: white;">DELF | DALF <br>
-        <span style="display: block; text-align: right;">Francês</span>
-    </p>
-</div>
-
-<div class="col-lg-1 col-xl-1 col-md-6 col-sm-6 col-6" style="background-color: #929DE3; height: 100px; border: 5px solid white;">
-    <p class="text1" style="color: white;">TestDaF/<br>DSH <br>
-        <span style="display: block; text-align: right;">Alemão</span>
-    </p>
-</div>
-
-<div class="col-lg-1 col-xl-1 col-md-6 col-sm-6 col-6" style="background-color: #929DE3; height: 100px; border: 5px solid white;">
-    <p class="text1" style="color: white;">JLPT<br><br>
-        <span style="display: block; text-align: right;">Japonês</span>
-    </p>
-</div>
-
-<div class="col-lg-1 col-xl-1 col-md-6 col-sm-6 col-6" style="background-color: #187bcd; height: 100px; border: 5px solid white;">
-    <p class="text1" style="color: white;">SAT <br><br>
-        <span style="display: block; text-align: right;">EUA</span>
-    </p>
-</div>
-
-<div class="col-lg-1 col-xl-1 col-md-6 col-sm-6 col-6" style="background-color: #187bcd; height: 100px; border: 5px solid white;">
-    <p class="text1" style="color: white;">ACT <br><br>
-        <span style="display: block; text-align: right;">EUA</span>
-    </p>
-</div>
-
-<div class="col-lg-1 col-xl-1 col-md-6 col-sm-6 col-6" style="background-color: #187bcd; height: 100px; border: 5px solid white;">
-    <p class="text1" style="color: white;">GRE  <br><br>
-        <span style="display: block; text-align: right;">EUA</span>
-    </p>
-</div>
-
-<div class="col-lg-1 col-xl-1 col-md-6 col-sm-6 col-6" style="background-color: #187bcd; height: 100px; border: 5px solid white;">
-    <p class="text1" style="color: white;">TesteAS <br><br>
-        <span style="display: block; text-align: right;">Alemanha</span>
-    </p>
-</div>
-<div class="col-lg-1 col-xl-1 col-md-6 col-sm-6 col-6" style="background-color: #1167b1; height: 100px; border: 5px solid white;">
-    <p class="text1" style="color: white;">MEXT
-        
-    </p>
-</div>
-<div class="col-lg-1 col-xl-1 col-md-6 col-sm-6 col-6" style="background-color: #1167b1; height: 100px; border: 5px solid white;">
-    <p class="text1" style="color: white;">Fullbright
-        
-    </p>
-</div>
-<div class="col-lg-1 col-xl-1 col-md-6 col-sm-6 col-6" style="background-color: #1167b1; height: 100px; border: 5px solid white;">
-    <p class="text1" style="color: white;">CSC
-        
-    </p>
-</div>
-<div class="col-lg-1 col-xl-1 col-md-6 col-sm-6 col-6" style="background-color: #1167b1; height: 100px; border: 5px solid white;">
-    <p class="text1" style="color: white;">DAAD
-        
-    </p>
-</div>
+    <!-- Idiomas -->    
+    <div class="col-lg-3 col-md-3 col-sm-6 col-6" style="background-color: #929DE3; min-height: 80px; border: 3px solid white; padding: 10px;">
+        <p class="text1" style="color: white;">TOEFL | IELTS <br>
+            <span style="display: block; text-align: right;">Inglês</span>
+        </p>
+    </div>
+    
+    <div class="col-lg-3 col-md-3 col-sm-6 col-6" style="background-color: #929DE3; min-height: 80px; border: 3px solid white; padding: 10px;">
+        <p class="text1" style="color: white;">DELF | DALF <br>
+            <span style="display: block; text-align: right;">Francês</span>
+        </p>
+    </div>
+    
+    <div class="col-lg-3 col-md-3 col-sm-6 col-6" style="background-color: #929DE3; min-height: 80px; border: 3px solid white; padding: 10px;">
+        <p class="text1" style="color: white;">TestDaF/DSH <br>
+            <span style="display: block; text-align: right;">Alemão</span>
+        </p>
+    </div>
+    
+    <div class="col-lg-3 col-md-3 col-sm-6 col-6" style="background-color: #929DE3; min-height: 80px; border: 3px solid white; padding: 10px;">
+        <p class="text1" style="color: white;">JLPT<br>
+            <span style="display: block; text-align: right;">Japonês</span>
+        </p>
+    </div>
+    
+    <!-- Exames -->    
+    <div class="col-lg-3 col-md-3 col-sm-6 col-6" style="background-color: #187bcd; min-height: 80px; border: 3px solid white; padding: 10px;">
+        <p class="text1" style="color: white;">SAT <br>
+            <span style="display: block; text-align: right;">EUA</span>
+        </p>
+    </div>
+    
+    <div class="col-lg-3 col-md-3 col-sm-6 col-6" style="background-color: #187bcd; min-height: 80px; border: 3px solid white; padding: 10px;">
+        <p class="text1" style="color: white;">ACT <br>
+            <span style="display: block; text-align: right;">EUA</span>
+        </p>
+    </div>
+    
+    <div class="col-lg-3 col-md-3 col-sm-6 col-6" style="background-color: #187bcd; min-height: 80px; border: 3px solid white; padding: 10px;">
+        <p class="text1" style="color: white;">GRE <br>
+            <span style="display: block; text-align: right;">EUA</span>
+        </p>
+    </div>
+    
+    <div class="col-lg-3 col-md-3 col-sm-6 col-6" style="background-color: #187bcd; min-height: 80px; border: 3px solid white; padding: 10px;">
+        <p class="text1" style="color: white;">TesteAS <br>
+            <span style="display: block; text-align: right;">Alemanha</span>
+        </p>
+    </div>
+    
+    <!-- Bolsas -->    
+    <div class="col-lg-3 col-md-3 col-sm-6 col-6" style="background-color: #1167b1; min-height: 80px; border: 3px solid white; padding: 10px;">
+        <p class="text1" style="color: white;">MEXT
+            <span style="display: block; text-align: right;">Japão</span>
+        </p>
+    </div>
+    
+    <div class="col-lg-3 col-md-3 col-sm-6 col-6" style="background-color: #1167b1; min-height: 80px; border: 3px solid white; padding: 10px;">
+        <p class="text1" style="color: white;">Fullbright
+            <span style="display: block; text-align: right;">EUA</span>
+        </p>
+    </div>
+    
+    <div class="col-lg-3 col-md-3 col-sm-6 col-6" style="background-color: #1167b1; min-height: 80px; border: 3px solid white; padding: 10px;">
+        <p class="text1" style="color: white;">CSC
+            <span style="display: block; text-align: right;">China</span>
+        </p>
+    </div>
+    
+    <div class="col-lg-3 col-md-3 col-sm-6 col-6" style="background-color: #1167b1; min-height: 80px; border: 3px solid white; padding: 10px;">
+        <p class="text1" style="color: white;">DAAD
+            <span style="display: block; text-align: right;">Alemanha</span>
+        </p>
     </div>
 </div>
+</div>
 
-<div class="container-fluid" style="margin-top: 10%;">
+<div class="container-fluid section-spacing">
     <div class="row">
-        <div class="col-1"></div>
-        <div class="col-5">
-    <p class="title1">Descubra sua vocação</p>
-    <p class="text1">De medicina à engenharia, de artes à diplomacia — o mundo te espera. Descubra qual caminho internacional combina com você.</p>
-    <button type="button" class="btn btn-primary btn-lg" style="display: block; margin: 20px auto 0 auto;">Faça já</button>   
-    </div>
-    <div class="col-1">
-    </div>
-    <div class="col-5"><img src="Imagens/segunda sessão.png" style="width: 100%;">  </div>
+        <div class="col-lg-1 col-md-1 d-none d-md-block"></div>
+        <div class="col-lg-5 col-md-5 col-sm-12 col-12 mb-4">
+            <p class="title1">Descubra sua vocação</p>
+            <p class="text1">De medicina à engenharia, de artes à diplomacia — o mundo te espera. Descubra qual caminho internacional combina com você.</p>
+            <button type="button" class="btn btn-primary btn-lg">Faça já</button>   
+        </div>
+        <div class="col-lg-1 col-md-1 d-none d-md-block"></div>
+        <div class="col-lg-5 col-md-5 col-sm-12 col-12">
+            <img src="Imagens/segunda sessão.png" alt="Segunda sessão" class="img-fluid">  
+        </div>
     </div>
 </div>
 
-<div class="container-fluid" style="margin-top: 10%;">
-    <div class="row">
-    <div class="col-1"></div>
-    <div class="col-5"><img src="Imagens/image 52.png" style="width: 100%;"></div>
-    <div class="col-1"></div>
-    <div class="col-5">
-        <p class="text1">Navegue por países com programas de bolsas de estudo internacionais e conheça, de forma prática e visual, as opções disponíveis para você.
+<div class="container-fluid section-spacing">
+    <div class="row reverse-columns-mobile">
+        <div class="col-lg-1 col-md-1 d-none d-md-block"></div>
+        <div class="col-lg-5 col-md-5 col-sm-12 col-12 mb-4">
+            <img src="Imagens/image 52.png" alt="Bolsas de estudo" class="img-fluid">
+        </div>
+        <div class="col-lg-1 col-md-1 d-none d-md-block"></div>
+        <div class="col-lg-5 col-md-5 col-sm-12 col-12">
+            <p class="text1">Navegue por países com programas de bolsas de estudo internacionais e conheça, de forma prática e visual, as opções disponíveis para você.
 Cada país conta com uma página exclusiva que reúne informações essenciais, como tipos de bolsas oferecidas, requisitos, universidades parceiras, dicas culturais e dados sobre o sistema educacional local.</p>
-<button type="button" class="btn btn-primary btn-lg" style="display: block; margin: 20px auto 0 auto;">Explore</button>   
-    </div>
-    </div>
-</div>
-
-<div class="container-fluid" style="margin-top: 10%;">
-    <div class="row">
-    <div class="col-1"></div>
-    <div class="col-5"><p class="title1">Ranking de universidades</p><p class="text1">Veja a melhor para o seu perfil</p>
-    <button type="button" class="btn btn-primary btn-lg" style="display: block; margin: 20px auto 0 auto;">Checar rank</button>   
-    </div>
-    <div class="col-5"><img src="imagens/image36.png" width="100%"></div>
-    </div>
-</div>
-
-<div class="container-fluid" style="margin-top: 10%;">
-    <div class="row">
-        <div class="col-1"></div>
-        <div class="col-4">
-         <p class="title1">Simulador de Prova</p>
-         <p class="text1">faça simulados para provas de diversos paises</p>
-         <img src="Imagens/image 37 (1).png" width="100%">
-         <button type="button" class="btn btn-primary btn-lg" style="display: block; margin: 20px auto 0 auto;">Realizar testes</button>   
+            <button type="button" class="btn btn-primary btn-lg">Explore</button>   
         </div>
-        <div class="col-2"></div>
-        <div class="col-4">
+    </div>
+</div>
+
+<div class="container-fluid section-spacing">
+    <div class="row">
+        <div class="col-lg-1 col-md-1 d-none d-md-block"></div>
+        <div class="col-lg-5 col-md-5 col-sm-12 col-12 mb-4">
+            <p class="title1">Ranking de universidades</p>
+            <p class="text1">Veja a melhor para o seu perfil</p>
+            <button type="button" class="btn btn-primary btn-lg">Checar rank</button>   
+        </div>
+        <div class="col-lg-5 col-md-5 col-sm-12 col-12">
+            <img src="imagens/image36.png" alt="Ranking de universidades" class="img-fluid">
+        </div>
+        <div class="col-lg-1 col-md-1 d-none d-md-block"></div>
+    </div>
+</div>
+
+<div class="container-fluid section-spacing">
+    <div class="row">
+        <div class="col-lg-1 col-md-1 d-none d-md-block"></div>
+        <div class="col-lg-4 col-md-5 col-sm-12 col-12 mb-5">
+            <p class="title1">Simulador de Prova</p>
+            <p class="text1">Faça simulados para provas de diversos países</p>
+            <img src="Imagens/image 37 (1).png" alt="Simulador de Prova" class="img-fluid mb-3">
+            <button type="button" class="btn btn-primary btn-lg">Realizar testes</button>   
+        </div>
+        <div class="col-lg-2 col-md-1 d-none d-md-block"></div>
+        <div class="col-lg-4 col-md-5 col-sm-12 col-12 mb-5">
             <p class="title1">Conversor de GPA</p>
-            <p class="text1">Insira suas notas do ensino medio
- e calcule seu GPA</p>
- <img src="Imagens/Rectangle 73.png" style="width: 100%;">
-  <button type="button" class="btn btn-primary btn-lg" style="display: block; margin: 20px auto 0 auto;">Converta suas notas</button>   
+            <p class="text1">Insira suas notas do ensino médio e calcule seu GPA</p>
+            <img src="Imagens/Rectangle 73.png" alt="Conversor de GPA" class="img-fluid mb-3">
+            <button type="button" class="btn btn-primary btn-lg">Converta suas notas</button>   
         </div>
+        <div class="col-lg-1 col-md-1 d-none d-md-block"></div>
     </div>
-    <div class="row" style="margin-top: 10%;">
-        <div class="col-1"></div>
-        <div class="col-4">
-         <p class="title1">Simulador de Entrevista</p>
-         <p class="text1">Simule como seria uma entrevista para universidades dos seus sonhos</p>
-         <img src="Imagens/image 38.png" width="100%">
-          <button type="button" class="btn btn-primary btn-lg" style="display: block; margin: 20px auto 0 auto;">Realizar entrevista</button>      
+    <div class="row section-spacing">
+        <div class="col-lg-1 col-md-1 d-none d-md-block"></div>
+        <div class="col-lg-4 col-md-5 col-sm-12 col-12 mb-5">
+            <p class="title1">Simulador de Entrevista</p>
+            <p class="text1">Simule como seria uma entrevista para universidades dos seus sonhos</p>
+            <img src="Imagens/image 38.png" alt="Simulador de Entrevista" class="img-fluid mb-3">
+            <button type="button" class="btn btn-primary btn-lg">Realizar entrevista</button>      
         </div>
-        <div class="col-2"></div>
-        <div class="col-4">
+        <div class="col-lg-2 col-md-1 d-none d-md-block"></div>
+        <div class="col-lg-4 col-md-5 col-sm-12 col-12 mb-5">
             <p class="title1">Descoberta Final</p>
             <p class="text1">Com bases nas notas, entrevista e provas, veja se foi aprovado</p>
- <img src="Imagens/image 39.png" style="width: 100%;">
-
+            <img src="Imagens/image 39.png" alt="Descoberta Final" class="img-fluid mb-3">
+            <button type="button" class="btn btn-primary btn-lg">Ver resultado</button>
         </div>
-</div>
-
-
-<div class="container-fluid" style="margin-top: 10%;">
-    <div class="row">
-    <div class="col-1"></div>
-    <div class="col-5"><img src="Imagens/image 51.png" style="width: 100%;"></div>
-    <div class="col-1"></div>
-    <div class="col-5">
-        <p class="text1">Pensado como um espaço de colaboração, o Fórum Comunitário da nossa plataforma foi criado para promover a troca de informações, experiências e dúvidas entre estudantes que estão em busca de bolsas de estudo no exterior. Aqui, cada usuário pode abrir tópicos, responder perguntas, compartilhar oportunidades e se conectar com outros que estão trilhando caminhos semelhantes.</p>
-<button type="button" class="btn btn-primary btn-lg" style="display: block; margin: 20px auto 0 auto;">Cheque o Fórum</button>   
-    </div>
+        <div class="col-lg-1 col-md-1 d-none d-md-block"></div>
     </div>
 </div>
 
-<div class="container-fluid" 
-     style="display: flex; justify-content: center; align-items: center;margin-top: 10%;">
-<img src="Imagens/Logo_DayDreaming_trasp 1.png" style="width: 50%;height: auto;">
+
+<div class="container-fluid section-spacing">
+    <div class="row reverse-columns-mobile">
+        <div class="col-lg-1 col-md-1 d-none d-md-block"></div>
+        <div class="col-lg-5 col-md-5 col-sm-12 col-12 mb-4">
+            <img src="Imagens/image 51.png" alt="Fórum Comunitário" class="img-fluid">
+        </div>
+        <div class="col-lg-1 col-md-1 d-none d-md-block"></div>
+        <div class="col-lg-5 col-md-5 col-sm-12 col-12">
+            <p class="text1">Pensado como um espaço de colaboração, o Fórum Comunitário da nossa plataforma foi criado para promover a troca de informações, experiências e dúvidas entre estudantes que estão em busca de bolsas de estudo no exterior. Aqui, cada usuário pode abrir tópicos, responder perguntas, compartilhar oportunidades e se conectar com outros que estão trilhando caminhos semelhantes.</p>
+            <button type="button" class="btn btn-primary btn-lg">Cheque o Fórum</button>   
+        </div>
+    </div>
 </div>
-<div class="container-fluid"></div>
+
+<footer class="container-fluid section-spacing text-center">
+    <img src="Imagens/Logo_DayDreaming_trasp 1.png" alt="Logo DayDreaming" class="img-fluid" style="max-width: 200px;">
+    <p class="text1 mt-3">© 2023 DayDreaming - Todos os direitos reservados</p>
+</footer>
 </body>
 </html>
